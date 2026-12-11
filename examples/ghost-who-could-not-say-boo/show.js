@@ -299,7 +299,7 @@ function roof(K, cast) {
 // ------------------------------------------------------------------ the play
 export default {
   title: 'The Ghost Who Could Not Say Boo', kicker: 'A puppet play in three acts', byline: 'for one small ghost, one child and a lantern',
-  endNote: 'He says hello now. Somebody always answers.',
+  endNote: 'He still says Boo. Somebody always jumps.',
   theme: {
     base: 'midnight', pal: { halo: '#e6bf7c' }, grade: { light: '#f0d2a0', amount: 0.26 },
     moods: {

@@ -323,7 +323,7 @@ export default {
       name: 'Act II · The Night the Lamp Went Out', mood: 'gale', music: { mode: 'phrygian', bpm: 84, feel: 'drone' },
       set: (K, cast) => gullRock(K, cast, { time: 'storm' }),
       beats: [
-        { text: 'The storm hit like a shoulder. One flash, and the lamp went out.', hold: 6,
+        { text: 'The storm hit like a shoulder. One flash, and the lamp went out, and every match on Gull Rock was soaked.', hold: 7,
           do: ({ keeper, lantern, lamp, bolt, stage, sound, at }) => {
             lantern.toKeeper(); keeper.place(-1.9, 0, KZ).pose(carry).express('worried'); stage.spot(-2, 6, 0);
             at(0.5, () => { bolt.show(); stage.mood({ key: ['#ffffff', 5] }, 0.05); sound.thunder(); stage.shake(0.3, 0.6); keeper.express('scared'); keeper.act('startle'); });
@@ -366,7 +366,7 @@ export default {
             at(0.8, () => keeper.act('point', { side: 'L', up: 46, dur: 2.6 }));
             at(1.8, () => { lamp.on(); sound.chime(4, 72); keeper.express('happy'); });
           } },
-        { text: 'The light went round again. And Hush, who never said a word, sent up a tall white fountain to say it for her.', hold: 9,
+        { text: 'The light went round again. And Hush, who never said a word, sent up a tall white fountain to say good morning for her.', hold: 9,
           do: ({ keeper, whale, lantern, spout, stage, sound, at }) => {
             lantern.toWhale(); whale.place(WX, DOWN, WZ).face('left').loop(swim).express('happy'); whale.moveTo(WX, { y: UP, speed: 2.6, face: false }); sound.splash(); stage.spot(1, 5, 2);
             at(1.0, () => { keeper.express('surprised'); });
