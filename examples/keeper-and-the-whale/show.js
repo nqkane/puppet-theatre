@@ -84,9 +84,9 @@ function keeper(K) {
       shinL: { paint: boot }, shinR: { paint: boot }, footL: { paint: sole }, footR: { paint: sole },
     },
     extras: [
-      // the beard: pinned under the mouth, loose, a beat behind everything he does
-      { name: 'beard', parent: 'head', at: [0, 0.2], z: 2.3, stiff: 1.6, damp: 0.18, lag: 1.2, brad: { r: 0.04, color: '#8d7a4a' },
-        shape: [[0, -0.98], [0.26, -0.8], [0.5, -0.3], [0.6, 0.18], [0.4, 0.03], [0.2, -0.02], [0, 0.01], [-0.2, -0.02], [-0.4, 0.03], [-0.6, 0.18], [-0.5, -0.3], [-0.26, -0.8]],
+      // the beard: pinned just under the mouth so it stays on the face, swinging a little a beat behind him
+      { name: 'beard', parent: 'head', at: [0, 0.3], z: 2.3, stiff: 2.6, damp: 0.3, lag: 0.7, limits: [-7, 7], brad: { r: 0.04, color: '#8d7a4a' },
+        shape: [[0, -0.72], [0.26, -0.6], [0.5, -0.22], [0.6, 0.18], [0.4, 0.03], [0.2, -0.02], [0, 0.01], [-0.2, -0.02], [-0.4, 0.03], [-0.6, 0.18], [-0.5, -0.22], [-0.26, -0.6]],
         paint: (p) => p.fill(CREAM).facets({ strength: 0.4, chips: 3 }).stripes({ angle: 90, w: 0.035, gap: 0.15, c: Col.dark(CREAM, 0.4), a: 0.55 }) },
       // the sou'wester: a low crown and a brim that droops past the ears
       { name: 'hat', parent: 'head', at: [0, 1.08], z: 2.4, stiff: 3.2, damp: 0.42, lag: 0.3, brad: false,
