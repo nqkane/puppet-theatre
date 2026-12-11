@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A puppet play</title>
+<!-- Copy the skill's assets/lib and assets/vendor next to this file (scripts/new_show.sh does it). -->
+<link rel="stylesheet" href="./lib/theatre.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<div id="stage"></div>
+<script type="module">
+import { play } from './lib/show.js';
+import show from './show.js';
+play(show, { mount: document.getElementById('stage') });
+</script>
+</body>
+</html>
