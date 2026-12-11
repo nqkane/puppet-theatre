@@ -7,6 +7,8 @@ machinery, a warm pool of light, a curtain, captions on a placard and music writ
 
 No image generation, no asset files, no build step. A show is one `show.js` file.
 
+**[▶ Watch the plays live](https://nqkane.github.io/puppet-theatre/)**
+
 ![The Keeper and the Whale: a lighthouse keeper puppet, a whale and a boat on rocking paper waves at dawn](docs/screenshots/keeper-morning.jpg)
 
 | | | |
@@ -48,6 +50,8 @@ No image generation, no asset files, no build step. A show is one `show.js` file
   browser.
 
 ## See the examples
+
+Watch them online at **<https://nqkane.github.io/puppet-theatre/>**, or run them on your own machine:
 
 ```bash
 git clone https://github.com/nqkane/puppet-theatre.git
