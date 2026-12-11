@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+# Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 # new_show.sh <target-dir> — start a show: copies the template and the kit (lib + vendored three.js and font) so the
 # folder is self-contained and can be served or hosted as it is.
 set -euo pipefail

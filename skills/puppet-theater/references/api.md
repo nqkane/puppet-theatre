@@ -252,4 +252,4 @@ Keys: space / right = next, left = back, `p` autoplay, `m` sound, `f` fullscreen
 - `stage.refit()` is called for you on resize.
 - `curtain: 'drop' | 'sides'` on the show object: `drop` (default) falls from the top to close and is hauled up to open, eased, middle first; `sides` closes from left and right and parts to open. The viewer can override with `?curtain=drop` or `?curtain=sides`.
 - Capture shot `curtain=0.4` shows the curtain 40 % raised over beat 0.
-- `credit: false` on the show object hides the end card's "Built with Puppet Theatre by nqkane" link.
+- `credit: false` on the show object hides the end card's "Built with Puppet Theater by nqkane" link.

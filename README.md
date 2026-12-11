@@ -1,13 +1,13 @@
-# Puppet Theatre
+# Puppet Theater
 
-**Tell a story as a marionette show, in the browser.** Puppet Theatre is a Claude skill and a small three.js kit for
+**Tell a story as a marionette show, in the browser.** Puppet Theater is a Claude skill and a small three.js kit for
 building interactive storytelling pages that look and move like a toy theatre: jointed cut-wood puppets pinned at
 the joints and hung on strings, faces that change expression, painted scenery that sways, rocks and drifts on stage
 machinery, a warm pool of light, a curtain, captions on a placard and music written live in code.
 
 No image generation, no asset files, no build step. A show is one `show.js` file.
 
-**[▶ Watch the plays live](https://nqkane.github.io/puppet-theatre/)**
+**[▶ Watch the plays live](https://nqkane.github.io/puppet-theater/)**
 
 ![The Keeper and the Whale: a lighthouse keeper puppet, a whale and a boat on rocking paper waves at dawn](docs/screenshots/keeper-morning.jpg)
 
@@ -51,11 +51,11 @@ No image generation, no asset files, no build step. A show is one `show.js` file
 
 ## See the examples
 
-Watch them online at **<https://nqkane.github.io/puppet-theatre/>**, or run them on your own machine:
+Watch them online at **<https://nqkane.github.io/puppet-theater/>**, or run them on your own machine:
 
 ```bash
-git clone https://github.com/nqkane/puppet-theatre.git
-cd puppet-theatre
+git clone https://github.com/nqkane/puppet-theater.git
+cd puppet-theater
 python3 -m http.server 8000
 ```
 
@@ -85,11 +85,11 @@ craft and originality rules.
 **Claude Code.** Link or copy the skill into your skills folder:
 
 ```bash
-git clone https://github.com/nqkane/puppet-theatre.git
-ln -s "$PWD/puppet-theatre/skills/puppet-theatre" ~/.claude/skills/puppet-theatre
+git clone https://github.com/nqkane/puppet-theater.git
+ln -s "$PWD/puppet-theater/skills/puppet-theater" ~/.claude/skills/puppet-theater
 ```
 
-**Claude apps.** Zip the `skills/puppet-theatre` folder and upload it as a custom skill in Claude's settings.
+**Claude apps.** Zip the `skills/puppet-theater` folder and upload it as a custom skill in Claude's settings.
 
 Then just ask. For example:
 
@@ -110,7 +110,7 @@ check its own work, and delivers a folder you can open or host anywhere.
 ## Make a show by hand
 
 ```bash
-skills/puppet-theatre/scripts/new_show.sh my-show     # copies the starter, the kit and three.js into my-show/
+skills/puppet-theater/scripts/new_show.sh my-show     # copies the starter, the kit and three.js into my-show/
 cd my-show && python3 -m http.server 8000             # open http://localhost:8000
 ```
 
@@ -167,8 +167,8 @@ function wanderer(K) {
 }
 ```
 
-The full API is in [`references/api.md`](skills/puppet-theatre/references/api.md); puppet design and rigging in
-[`references/puppets.md`](skills/puppet-theatre/references/puppets.md).
+The full API is in [`references/api.md`](skills/puppet-theater/references/api.md); puppet design and rigging in
+[`references/puppets.md`](skills/puppet-theater/references/puppets.md).
 
 ## Places: scenery from the setting
 
@@ -190,7 +190,7 @@ K.ambient('rain');
 
 Options: `night`, `tone` (recolour), `wings`, `lip`, `air`, `clouds`, `fish`, `window`, `seed`. Machinery on any piece:
 `rock`, `sway`, `bob`, `spin`, `drift`, `hang`. Details in
-[`references/places.md`](skills/puppet-theatre/references/places.md).
+[`references/places.md`](skills/puppet-theater/references/places.md).
 
 ## Curtains, themes, faces and sound
 
@@ -203,7 +203,7 @@ Options: `night`, `tone` (recolour), `wings`, `lip`, `air`, `clouds`, `fish`, `w
 **Themes.** `carnival` (aubergine, saffron, sea-blue), `woodland` (spruce, birch, rowan), `abyss` (indigo, sea-green,
 brass), `midnight` (ink blue, violet, candle amber), `clockwork` (soot, verdigris, copper), `frost` (slate,
 lingonberry, cream). Each sets the palette, light moods, colour grade, ornament and music; make your own with
-`makeTheme` or `{ base: 'frost', pal: { ... } }`. See [`references/themes.md`](skills/puppet-theatre/references/themes.md).
+`makeTheme` or `{ base: 'frost', pal: { ... } }`. See [`references/themes.md`](skills/puppet-theater/references/themes.md).
 
 **Light.** Each act and beat can change the mood: `day`, `dusk`, `night`, `storm`, `dawn`, `ember`, `eerie`, `dark`.
 
@@ -219,7 +219,7 @@ cast is built: `K.EXPRESSIONS.dizzy = { eyes: 'squint', brow: [0.3, 0.4], mouth:
 any Chrome or Chromium; nothing to install.
 
 ```bash
-C=skills/puppet-theatre/scripts/capture.mjs
+C=skills/puppet-theater/scripts/capture.mjs
 node $C examples/juggler-and-the-moon all --sheet                # title + every beat + a contact sheet
 node $C examples/juggler-and-the-moon beat=4@0.6 --size wide     # beat 4 (0-indexed), 0.6 s in, 1920x1080
 node $C examples/juggler-and-the-moon curtain=0.4                # the curtain 40 % raised
@@ -244,7 +244,7 @@ URL options: `?beat=5` (jump straight to a beat), `?auto=0` (start paused), `?mu
 ## Project layout
 
 ```text
-skills/puppet-theatre/
+skills/puppet-theater/
   SKILL.md                 the skill: style laws, originality rules, spec template, workflow, checklist
   references/              api, puppets, places, stagecraft, look, story, themes, process
   assets/lib/              the kit: paint, puppet, stage, places, themes, show, sound, theatre.css
@@ -259,7 +259,7 @@ docs/screenshots/          the pictures in this README
 
 ## Licence
 
-Puppet Theatre is released under the [MIT License](LICENSE).
+Puppet Theater is released under the [MIT License](LICENSE).
 
 ## Contributing
 

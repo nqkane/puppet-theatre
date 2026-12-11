@@ -1,4 +1,4 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // themes.js — a theme is the THEATRE (its wood, cloth, arch, ornament, light, tune), not the story.
 // One theatre can stage many tales; a tale picks the theatre whose mood it needs, or brings its own.
 //

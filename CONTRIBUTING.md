@@ -1,6 +1,6 @@
-# Contributing to Puppet Theatre
+# Contributing to Puppet Theater
 
-Thank you for helping. This project is a Claude skill (`skills/puppet-theatre`) plus example shows (`examples/`).
+Thank you for helping. This project is a Claude skill (`skills/puppet-theater`) plus example shows (`examples/`).
 Contributions of every size are welcome: a bug fix, a new place or theme, a gesture, a sharper paragraph in the docs,
 or a whole new example play.
 
@@ -24,8 +24,8 @@ or a whole new example play.
 You need a modern browser, Node 22 or newer, and Chrome or Chromium (only for the capture script). Nothing to install.
 
 ```bash
-git clone https://github.com/nqkane/puppet-theatre.git
-cd puppet-theatre
+git clone https://github.com/nqkane/puppet-theater.git
+cd puppet-theater
 python3 -m http.server 8000          # any static server; ES modules do not load from file://
 # open http://localhost:8000/examples/
 ```
@@ -34,12 +34,12 @@ python3 -m http.server 8000          # any static server; ES modules do not load
 
 | Path | What it is |
 |---|---|
-| `skills/puppet-theatre/SKILL.md` | the skill: the rules Claude follows, the workflow, the checklist |
-| `skills/puppet-theatre/references/*.md` | detailed guides: `api`, `puppets`, `places`, `stagecraft`, `look`, `story`, `themes`, `process` |
-| `skills/puppet-theatre/assets/lib/` | the kit: `paint.js` (shapes, painter, faces), `puppet.js` (rigs, gestures), `stage.js` (theatre, flats, curtain, light), `places.js` (settings), `themes.js`, `show.js` (runner and UI), `sound.js`, `theatre.css` |
-| `skills/puppet-theatre/assets/template/` | the starter show that `new_show.sh` copies |
-| `skills/puppet-theatre/assets/vendor/` | three.js and the Fraunces font, with their licences; do not edit |
-| `skills/puppet-theatre/scripts/` | `capture.mjs` (headless frames and contact sheets), `new_show.sh` |
+| `skills/puppet-theater/SKILL.md` | the skill: the rules Claude follows, the workflow, the checklist |
+| `skills/puppet-theater/references/*.md` | detailed guides: `api`, `puppets`, `places`, `stagecraft`, `look`, `story`, `themes`, `process` |
+| `skills/puppet-theater/assets/lib/` | the kit: `paint.js` (shapes, painter, faces), `puppet.js` (rigs, gestures), `stage.js` (theatre, flats, curtain, light), `places.js` (settings), `themes.js`, `show.js` (runner and UI), `sound.js`, `theatre.css` |
+| `skills/puppet-theater/assets/template/` | the starter show that `new_show.sh` copies |
+| `skills/puppet-theater/assets/vendor/` | three.js and the Fraunces font, with their licences; do not edit |
+| `skills/puppet-theater/scripts/` | `capture.mjs` (headless frames and contact sheets), `new_show.sh` |
 | `index.html` | the playbill: a card for each example |
 | `examples/` | one folder per show |
 
@@ -60,9 +60,9 @@ python3 -m http.server 8000          # any static server; ES modules do not load
 5. **Look at it.** There are no unit tests; the check is the picture. Capture before and after:
 
    ```bash
-   node skills/puppet-theatre/scripts/capture.mjs examples/juggler-and-the-moon all --sheet
-   node skills/puppet-theatre/scripts/capture.mjs examples/juggler-and-the-moon all --sheet --size wide
-   node skills/puppet-theatre/scripts/capture.mjs examples/theme-sampler beat=0@4 --query "theme=abyss&place=sea"
+   node skills/puppet-theater/scripts/capture.mjs examples/juggler-and-the-moon all --sheet
+   node skills/puppet-theater/scripts/capture.mjs examples/juggler-and-the-moon all --sheet --size wide
+   node skills/puppet-theater/scripts/capture.mjs examples/theme-sampler beat=0@4 --query "theme=abyss&place=sea"
    ```
 
    The run must end with `page: no errors`. Check portrait and wide, and mid-motion frames (`beat=3@0.6`,
@@ -73,12 +73,12 @@ python3 -m http.server 8000          # any static server; ES modules do not load
 ## Adding an example show
 
 ```bash
-skills/puppet-theatre/scripts/new_show.sh examples/my-show
+skills/puppet-theater/scripts/new_show.sh examples/my-show
 ```
 
 Then point its `index.html` at the shared kit (copy the imports from an existing example), fill in the PUPPET SPEC
 block at the top of `show.js`, and follow the workflow in `SKILL.md`. Add a gallery image
-(`skills/puppet-theatre/assets/gallery/<folder>.jpg`) and a card in the playbill, `index.html` at the top of the project. A good example teaches
+(`skills/puppet-theater/assets/gallery/<folder>.jpg`) and a card in the playbill, `index.html` at the top of the project. A good example teaches
 something the others do not: a new place, a new rig, a new mechanism.
 
 ## Pull request checklist

@@ -1,5 +1,5 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
-// paint.js — the material of the puppet theatre: outlines, painted prints, and cut pieces.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// paint.js — the material of the puppet theater: outlines, painted prints, and cut pieces.
 //
 // Everything on stage is a PIECE: a flat sheet (thin plywood / heavy card) cut along an outline,
 // painted on its face, with a real cut edge. A piece is

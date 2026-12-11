@@ -1,4 +1,4 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // stage.js — the toy theatre: a booth front with an arch, curtains, a raked floor, a backcloth, wings, a warm
 // pool of light, and FLATS (painted cut pieces) flown, slid, rocked and hung at different depths behind the arch.
 //

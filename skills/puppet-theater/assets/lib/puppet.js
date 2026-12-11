@@ -1,4 +1,4 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // puppet.js — marionettes: flat cut pieces pinned at joints, hung on strings from a hand you never see.
 //
 // A puppet is a tree of PARTS. Each part is a piece (paint.js) whose outline's (0,0) is its joint; it pivots there

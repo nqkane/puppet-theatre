@@ -1,4 +1,4 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // sound.js — the pit: a small generative music box and wooden stage noises, all synthesised (no audio files).
 // Quiet by design: the music is a bed under the story, the effects are single soft knocks.
 //

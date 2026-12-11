@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // capture.mjs — look at a show without opening a browser: serves the project, drives headless Chrome over the
 // DevTools protocol, and saves deterministic frames (fixed clock: the same command always gives the same image).
 // No dependencies: Node 22+ (built-in WebSocket) and any Chrome / Chromium.

@@ -1,4 +1,4 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // places.js — the world round the action, chosen by WHERE the story is, not by the theatre.
 //
 //   K.place('underwater')            in an act's set(): paints the backcloth and the boards, stands ground rows across

@@ -1,4 +1,4 @@
-// Puppet Theatre (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
+// Puppet Theater (c) 2026 nqkane, https://github.com/nqkane. MIT License, see LICENSE.
 // show.js — the stage manager: runs a SHOW (acts made of beats), draws the story card, the title, the controls,
 // and exposes a deterministic hook for captures.
 //
@@ -56,7 +56,7 @@ export async function play(show, { mount = document.body } = {}) {
   // ---------------------------------------------------------------- interface
   const ui = el('div', 'pt-ui');
   const titleCard = el('div', 'pt-title', `<div class="pt-title-kicker">${show.kicker || 'A puppet play'}</div><h1>${show.title || 'Untitled'}</h1>${show.byline ? `<div class="pt-title-by">${show.byline}</div>` : ''}<button class="pt-begin" type="button">Raise the curtain</button>`);
-  const endCard = el('div', 'pt-title pt-end', `<h1>${show.endTitle || 'The End'}</h1>${show.endNote ? `<div class="pt-title-by">${show.endNote}</div>` : ''}<button class="pt-begin" type="button">Play it again</button>${show.credit === false ? '' : `<a class="pt-credit" href="https://github.com/nqkane" target="_blank" rel="noopener">Built with Puppet Theatre by nqkane</a>`}`);
+  const endCard = el('div', 'pt-title pt-end', `<h1>${show.endTitle || 'The End'}</h1>${show.endNote ? `<div class="pt-title-by">${show.endNote}</div>` : ''}<button class="pt-begin" type="button">Play it again</button>${show.credit === false ? '' : `<a class="pt-credit" href="https://github.com/nqkane" target="_blank" rel="noopener">Built with Puppet Theater by nqkane</a>`}`);
   const card = el('div', 'pt-card'), kicker = el('div', 'pt-kicker'), text = el('p', 'pt-text'); text.setAttribute('aria-live', 'polite'); card.append(kicker, text);
   const bar = el('div', 'pt-bar');
   const bPrev = el('button', 'pt-btn', ICON.prev), bPlay = el('button', 'pt-btn', auto ? ICON.pause : ICON.play), bNext = el('button', 'pt-btn', ICON.next), bSnd = el('button', 'pt-btn', sound.on ? ICON.on : ICON.off), pips = el('div', 'pt-pips');

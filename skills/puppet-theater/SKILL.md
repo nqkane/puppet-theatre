@@ -1,5 +1,5 @@
 ---
-name: puppet-theatre
+name: puppet-theater
 description: >-
   Builds interactive storytelling web pages as a marionette show in a toy theatre, with three.js: jointed cut-wood
   puppets pinned at the joints and hung on strings, carved-facet painting, swappable facial expressions, a booth
@@ -15,7 +15,7 @@ metadata:
   version: "0.1.0"
 ---
 
-# Puppet theatre
+# Puppet theater
 
 One style, any story: a marionette show watched through the arch of a toy theatre. Flat pieces cut from painted
 wood are pinned together at the joints and hang on strings from a hand nobody sees. Behind them, painted flats
@@ -92,7 +92,7 @@ reference's ornaments or props; (4) the composition: a different stage, framing 
 the kit's own dark inked edge, open full-screen stage and place machinery, not the reference's outline or frame.
 Never trace, never name the artist or studio in the page, and never use an artist's signature look as a preset.
 
-**Credit.** Every show ends with a small "Built with Puppet Theatre by nqkane" link on the end card. Leave it in
+**Credit.** Every show ends with a small "Built with Puppet Theater by nqkane" link on the end card. Leave it in
 unless the user asks to remove it; `credit: false` on the show object hides it.
 
 ## 3. Before code: write the puppet spec
