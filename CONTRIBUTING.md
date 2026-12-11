@@ -40,7 +40,8 @@ python3 -m http.server 8000          # any static server; ES modules do not load
 | `skills/puppet-theatre/assets/template/` | the starter show that `new_show.sh` copies |
 | `skills/puppet-theatre/assets/vendor/` | three.js and the Fraunces font, with their licences; do not edit |
 | `skills/puppet-theatre/scripts/` | `capture.mjs` (headless frames and contact sheets), `new_show.sh` |
-| `examples/` | one folder per show, plus the playbill `index.html` |
+| `index.html` | the playbill: a card for each example |
+| `examples/` | one folder per show |
 
 ## Making a change
 
@@ -77,7 +78,7 @@ skills/puppet-theatre/scripts/new_show.sh examples/my-show
 
 Then point its `index.html` at the shared kit (copy the imports from an existing example), fill in the PUPPET SPEC
 block at the top of `show.js`, and follow the workflow in `SKILL.md`. Add a gallery image
-(`skills/puppet-theatre/assets/gallery/<folder>.jpg`) and a card in `examples/index.html`. A good example teaches
+(`skills/puppet-theatre/assets/gallery/<folder>.jpg`) and a card in the playbill, `index.html` at the top of the project. A good example teaches
 something the others do not: a new place, a new rig, a new mechanism.
 
 ## Pull request checklist

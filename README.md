@@ -55,7 +55,7 @@ cd puppet-theatre
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000/examples/> for the playbill. Any static server works; the pages use ES modules, so they
+Open <http://localhost:8000/> for the playbill. Any static server works; the pages use ES modules, so they
 will not load from `file://`.
 
 | Show | Setting | What it shows off |
@@ -248,7 +248,8 @@ skills/puppet-theatre/
   assets/vendor/           three.js r187 and the Fraunces font, with their licences
   assets/gallery/          one picture per example
   scripts/                 capture.mjs, new_show.sh
-examples/                  the example plays and the playbill (index.html)
+index.html                 the playbill: links to every example
+examples/                  the example plays
 docs/screenshots/          the pictures in this README
 ```
 
